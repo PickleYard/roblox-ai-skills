@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Install the Roblox skills into Claude Code (macOS / Linux / Git Bash).
 #   bash install.sh
-# Copies skills/* to ~/.claude/skills and agents/* to ~/.claude/agents.
+# Copies skills/<discipline>/<skill> to ~/.claude/skills and agents/* to ~/.claude/agents.
 # A skill folder that already exists is backed up first, and your LOCAL.md is carried over.
 set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"
@@ -10,7 +10,8 @@ agents_dst="$HOME/.claude/agents"
 mkdir -p "$skills_dst" "$agents_dst"
 stamp="$(date +%Y%m%d-%H%M%S)"
 
-for src in "$here"/skills/*/; do
+for src in "$here"/skills/*/*/; do
+  [ -f "$src/SKILL.md" ] || continue
   name="$(basename "$src")"
   dst="$skills_dst/$name"
   local_md=""

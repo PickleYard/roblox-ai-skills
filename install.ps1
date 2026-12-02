@@ -1,6 +1,6 @@
 # Install the Roblox skills into Claude Code (Windows).
 #   Right-click > Run with PowerShell, or:  powershell -ExecutionPolicy Bypass -File install.ps1
-# Copies skills\* to %USERPROFILE%\.claude\skills and agents\* to %USERPROFILE%\.claude\agents.
+# Copies skills\<discipline>\<skill> to %USERPROFILE%\.claude\skills and agents\* to %USERPROFILE%\.claude\agents.
 # A skill folder that already exists is backed up first, and your LOCAL.md is carried over.
 
 $ErrorActionPreference = "Stop"
@@ -11,7 +11,10 @@ $agentsDst = Join-Path $claude "agents"
 New-Item -ItemType Directory -Force $skillsDst, $agentsDst | Out-Null
 $stamp = Get-Date -Format "yyyyMMdd-HHmmss"
 
-Get-ChildItem (Join-Path $here "skills") -Directory | ForEach-Object {
+Get-ChildItem (Join-Path $here "skills") -Directory |
+    Get-ChildItem -Directory |
+    Where-Object { Test-Path -LiteralPath (Join-Path $_.FullName "SKILL.md") -PathType Leaf } |
+    ForEach-Object {
     $dst = Join-Path $skillsDst $_.Name
     $local = $null
     if (Test-Path $dst) {

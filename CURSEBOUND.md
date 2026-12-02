@@ -19,23 +19,60 @@ This is a design and workflow pack, not a working Roblox game. No dependencies, 
 - [workflow](docs/WORKFLOW.md)
 - [Visual reference briefs](assets/references/REFERENCE_BRIEFS.md)
 
-## Project skills
+## Skills by discipline
 
-Each skill has a `SKILL.md` and a `references/known-failures.md` in its folder.
+Each group links to the CurseBound design skills and the reusable Roblox skills for that discipline. For project work, read the relevant CurseBound skill and project docs before applying the reusable implementation workflow. Open `references/` inside a skill folder for its supporting notes.
 
-- [animation-designer](skills/animation-designer/SKILL.md)
-- [asset-creator](skills/asset-creator/SKILL.md)
-- [audio-designer](skills/audio-designer/SKILL.md)
-- [combat-designer](skills/combat-designer/SKILL.md)
-- [economy-designer](skills/economy-designer/SKILL.md)
-- [enemy-designer](skills/enemy-designer/SKILL.md)
-- [forging-designer](skills/forging-designer/SKILL.md)
-- [game-director](skills/game-director/SKILL.md)
-- [progression-designer](skills/progression-designer/SKILL.md)
-- [qa-engineer](skills/qa-engineer/SKILL.md)
-- [quest-designer](skills/quest-designer/SKILL.md)
-- [roblox-engineer](skills/roblox-engineer/SKILL.md)
-- [security-engineer](skills/security-engineer/SKILL.md)
-- [ui-designer](skills/ui-designer/SKILL.md)
-- [vfx-designer](skills/vfx-designer/SKILL.md)
-- [world-builder](skills/world-builder/SKILL.md)
+### Game design
+
+- [game-director](skills/game-design/game-director/SKILL.md)
+- [combat-designer](skills/game-design/combat-designer/SKILL.md)
+- [enemy-designer](skills/game-design/enemy-designer/SKILL.md)
+- [economy-designer](skills/game-design/economy-designer/SKILL.md)
+- [forging-designer](skills/game-design/forging-designer/SKILL.md)
+- [progression-designer](skills/game-design/progression-designer/SKILL.md)
+- [quest-designer](skills/game-design/quest-designer/SKILL.md)
+
+### World design
+
+- [world-builder](skills/world-design/world-builder/SKILL.md)
+- [roblox-map](skills/world-design/roblox-map/SKILL.md)
+
+### Modeling and textures
+
+- [asset-creator](skills/modeling-and-textures/asset-creator/SKILL.md)
+- [roblox-3d-model](skills/modeling-and-textures/roblox-3d-model/SKILL.md)
+- [roblox-texture-gen](skills/modeling-and-textures/roblox-texture-gen/SKILL.md)
+
+### Animation
+
+- [animation-designer](skills/animation/animation-designer/SKILL.md)
+- [roblox-animation](skills/animation/roblox-animation/SKILL.md)
+
+### Visual effects
+
+- [vfx-designer](skills/visual-effects/vfx-designer/SKILL.md)
+- [roblox-vfx](skills/visual-effects/roblox-vfx/SKILL.md)
+
+### Sound effects
+
+- [audio-designer](skills/sound-effects/audio-designer/SKILL.md)
+- [roblox-sfx](skills/sound-effects/roblox-sfx/SKILL.md)
+
+### User interface
+
+- [ui-designer](skills/user-interface/ui-designer/SKILL.md)
+- [roblox-ui](skills/user-interface/roblox-ui/SKILL.md)
+
+### Engineering and QA
+
+- [roblox-engineer](skills/engineering/roblox-engineer/SKILL.md)
+- [roblox-code](skills/engineering/roblox-code/SKILL.md)
+- [security-engineer](skills/engineering/security-engineer/SKILL.md)
+- [qa-engineer](skills/engineering/qa-engineer/SKILL.md)
+
+### Workflow and setup
+
+- [create-roblox-game](skills/workflow/create-roblox-game/SKILL.md)
+- [roblox-build-orchestrator](skills/workflow/roblox-build-orchestrator/SKILL.md)
+- [roblox-skills-setup](skills/workflow/roblox-skills-setup/SKILL.md)

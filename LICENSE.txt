@@ -8,7 +8,7 @@ You may not sell these skills, or a modified copy of them, or put them in a
 paid bundle. If you share them for free, link back to the SyphoDev YouTube
 channel as the source.
 
-Fonts in skills/roblox-ui/references/fonts are Fredoka, under the SIL Open
+Fonts in skills/user-interface/roblox-ui/references/fonts are Fredoka, under the SIL Open
 Font License 1.1 (https://openfontlicense.org).
 
 Third-party tools and AI models the skills call (Blender, Rojo, Kaggle,

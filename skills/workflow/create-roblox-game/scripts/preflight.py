@@ -27,10 +27,17 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-# The skills folder: ROBLOX_SKILLS_DIR if set, else the folder this skill lives
-# in, else the standard Claude Code location.
-SKILLS = Path(os.environ.get("ROBLOX_SKILLS_DIR") or Path(__file__).resolve().parent.parent.parent)
-if not (SKILLS / "create-roblox-game").exists():
+# The skills folder: ROBLOX_SKILLS_DIR if set, else the repository or installed skills folder.
+SKILLS_PARENT = Path(__file__).resolve().parents[2]
+DEFAULT_SKILLS = SKILLS_PARENT.parent if SKILLS_PARENT.name == "workflow" else SKILLS_PARENT
+SKILLS = Path(os.environ.get("ROBLOX_SKILLS_DIR") or DEFAULT_SKILLS)
+
+
+def has_skill(root: Path, name: str) -> bool:
+    return (root / name / "SKILL.md").is_file() or any(root.glob(f"*/{name}/SKILL.md"))
+
+
+if not has_skill(SKILLS, "create-roblox-game"):
     SKILLS = Path.home() / ".claude" / "skills"
 
 # name, required, what it unblocks
@@ -156,7 +163,7 @@ def main() -> int:
     rows: list[tuple[str, str, bool, bool, str]] = []  # group, name, ok, required, detail
 
     for name, required, unblocks in STAGE_SKILLS:
-        ok = (SKILLS / name / "SKILL.md").exists()
+        ok = has_skill(SKILLS, name)
         rows.append(("skills", name, ok, required, unblocks if ok else f"MISSING - blocks {unblocks}"))
 
     ok, detail = check_cmd("python", ["--version"])

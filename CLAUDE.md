@@ -4,6 +4,6 @@ Original anime dark-fantasy Roblox action RPG. Read `docs/GAME_DESIGN.md`, `docs
 - Local Rojo source is authoritative for code; document ownership of Studio-authored assets separately. Never silently overwrite existing work.
 - Server owns damage, rewards, items, currency, quest progress and cooldowns. Validate requests and rate-limit. Keep secrets outside source and chat.
 - Centralize config and network contracts; isolate pure rules for tests. Require build, tests, lint, format checks and relevant Studio playtests.
-- Use specialized skills in `skills/`; load references only as needed. Record reproducible fixes and regression tests, not guesses.
+- Use the [CurseBound skill index](CURSEBOUND.md#skills-by-discipline) to find related skills under `skills/<discipline>/<skill>/`. Read the CurseBound design skill and relevant project docs before applying the paired reusable Roblox skill. Load references as needed. Record reproducible fixes and regression tests, not guesses.
 - Ask approval for paid services, uploads, public publishing, destructive operations and system-wide installs. Never fabricate tests or integrations.
 - Update session handoff, decisions, issues and asset register after milestones. Use original/licensed assets only.

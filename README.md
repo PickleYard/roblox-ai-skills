@@ -32,8 +32,8 @@ Plus 7 agents (`agents/`) the orchestrator hands work to.
 2. Unzip this folder anywhere.
 3. Windows: right-click `install.ps1` > Run with PowerShell.
    macOS / Linux: `bash install.sh`
-   (Or copy `skills/*` into `~/.claude/skills/` and `agents/*` into
-   `~/.claude/agents/` yourself.)
+   (For a manual install, copy each `skills/<discipline>/<skill>/` folder into
+   `~/.claude/skills/` and copy `agents/*` into `~/.claude/agents/`.)
 4. Restart Claude Code and type `/roblox-skills-setup`.
 
 The setup skill checks what you have installed, tells you what each missing
@@ -67,7 +67,7 @@ The Kaggle scripts now stop with a message instead of running. If you set Kaggle
 already, stop using it for your game, and don't make a second Kaggle account (the
 Terms ban that too). For now, hard-surface props go through Kiln and organic meshes
 through a Hugging Face Space, one at a time. Details at the top of
-`skills/roblox-3d-model/SKILL.md`. A checked replacement for batches is coming.
+`skills/modeling-and-textures/roblox-3d-model/SKILL.md`. A checked replacement for batches is coming.
 
 ## Things to know
 
@@ -79,7 +79,7 @@ through a Hugging Face Space, one at a time. Details at the top of
   Python with numpy, scipy and Pillow, and Blender). Its harvester ships empty: you
   take free VFX packs into your own Roblox account and it builds your library
   from them. Check each pack's terms before publishing a game with its effects.
-- **Model licences matter.** Read `skills/roblox-3d-model/references/licences.md`
+- **Model licences matter.** Read `skills/modeling-and-textures/roblox-3d-model/references/licences.md`
   before generating models; some AI model licences exclude some regions or uses.
 - **`LOCAL.md` is personal.** If you share your own version of a skill, leave
   it out.

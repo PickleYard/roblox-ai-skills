@@ -30,7 +30,9 @@ from pathlib import Path
 # fall back to the standard Claude Code location.
 _SKILLS = Path(__file__).resolve().parent.parent.parent
 CODE_SKILL = _SKILLS / "roblox-code" / "scripts" / "new_project.py"
-if not CODE_SKILL.exists():
+if not CODE_SKILL.is_file():
+    CODE_SKILL = _SKILLS.parent / "engineering" / "roblox-code" / "scripts" / "new_project.py"
+if not CODE_SKILL.is_file():
     CODE_SKILL = Path.home() / ".claude" / "skills" / "roblox-code" / "scripts" / "new_project.py"
 
 TODO = "TODO"
