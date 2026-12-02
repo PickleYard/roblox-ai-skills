@@ -17,7 +17,7 @@ This is a design and workflow pack, not a working Roblox game. No dependencies, 
 - [session handoff](docs/SESSION_HANDOFF.md)
 - [technical design](docs/TECHNICAL_DESIGN.md)
 - [workflow](docs/WORKFLOW.md)
-- [Visual reference briefs](assets/references/REFERENCE_BRIEFS.md)
+- [Visual reference guide and concept boards](assets/references/REFERENCE_BRIEFS.md)
 
 ## Skills by discipline
 

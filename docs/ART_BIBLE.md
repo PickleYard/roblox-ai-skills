@@ -1,5 +1,8 @@
 # Art bible
 Original stylized anime dark fantasy, strong silhouettes, medieval architecture, painterly low-poly foliage, deliberate contrast and readable combat. Obsidian, charcoal, midnight violet, muted silver, warm gold. Malith black/violet, corruption crimson, frost cyan, traditional magic/forge amber. Keep traversable space and enemy telegraphs legible. Avoid generic primitive piles or excessive realistic noise.
+
+See the [visual reference guide](../assets/references/REFERENCE_BRIEFS.md) for the concept boards and discipline-specific design cues.
+
 ## Models
 Hard surface: procedural Blender mesh, purposeful bevels, UVs, high-to-low bake (normal/AO and color/material maps as appropriate), correct scale/pivot/grip, simplified collision. Organic: approved image-to-3D or manual model, retopology, multiple-angle inspection. Suggested starting budgets (not platform limits): starter sword 1–3k triangles; hero weapon 3–6k; common prop 100–800; standard enemy 3–8k. Verify current engine limits and actual mobile performance. Texture starting point 512–1024px per asset, atlas where useful. Do not bake dynamic glows or strong directional lighting into base color; separate emissive-looking runtime effects and PBR maps. Verify Roblox material support and import appearance. Record triangles, dimensions, textures, license, paths and asset IDs.
 ## UI
