@@ -1,5 +1,7 @@
 # SyphoDev Roblox Skills (free)
 
+For the CurseBound project and Obsidian vault, open [CurseBound Project](CURSEBOUND.md).
+
 A set of Claude Code skills and agents for making Roblox games with AI: code,
 UI, maps, 3D models, textures, VFX, SFX, animation, and a front door that
 takes one game idea through research, design, build and playtest.

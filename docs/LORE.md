@@ -1,0 +1,4 @@
+# Lore
+Humanity once fought the Hollowborn and sealed their essence inside human vessels. The ritual was forbidden after vessels lost control. Centuries later, children born with a mysterious Cursebrand are called Forsaken, feared and rejected by society. The player is exiled, denied sword academy training, and begins with a damaged weapon. Their curse lets them absorb and adapt supernatural enemy essence; what society fears may surpass traditional magic.
+Journey: Outcast → Wanderer → Awakening → Proven → Ascendant → Calamity. The Hollow Knight was an adventurer who lost control of the curse. The first victory reveals the player's potential.
+Terms: Malith (energy), Malith Capacity (storage), Control (efficiency), Recovery (regeneration), Hollow Resonance (compatibility), Cursebrand (mark), Essence Imprint (permanent ability record), Manifestation (temporary form). All names provisional; verify originality before public branding.
