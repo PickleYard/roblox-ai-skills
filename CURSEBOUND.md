@@ -15,6 +15,7 @@ This is a design and workflow pack, not a working Roblox game. No dependencies, 
 - [lore](docs/LORE.md)
 - [roadmap](docs/ROADMAP.md)
 - [session handoff](docs/SESSION_HANDOFF.md)
+- [story and first quests](docs/STORY.md)
 - [technical design](docs/TECHNICAL_DESIGN.md)
 - [workflow](docs/WORKFLOW.md)
 - [Visual reference guide and concept boards](assets/references/REFERENCE_BRIEFS.md)
