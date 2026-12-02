@@ -25,9 +25,12 @@ Six consistent environmental panels: Ashen Hollow weathered forest village; Vale
 Build regional palettes from consistent base materials and distinct lighting. Use warm lanterns on timber and stone in Ashen Hollow, ember-lit foliage for woodland, pale broken arches for ruins, orange fissures against dark rock for volcanic spaces, and violet accents and floating silhouettes for severe corruption. The board introduces alternate region labels. Use the written briefs and project docs for region names and scope.
 
 ## 03 Weapons
+
+![Weapon tier guide comparing six weapon silhouettes across bronze, iron, steel, platinum, mythril, astral, and calamity](images/weapon-tier-guide.png)
+
 Six original sword family silhouettes: longsword, katana, greatsword, twin blades, rapier, war scythe. Starter longsword dark forged steel, worn leather, modest brass guard, restrained violet rune accent. Include front/side/three-quarter, hilt and blade details for production; no aura obscuring geometry. High-poly finish and low-poly baked look should share silhouette.
 
-See the weapon lineup in the [overview board](#overview-board) for silhouette comparisons and [materials and forging](#06-materials-and-forging) for surface and tier treatments. Keep grip, guard, and blade profile distinct at gameplay distance. Carry the family silhouette across material variants and keep glow secondary to the edge and hilt.
+Use the rows to keep each family recognizable across material tiers. Compare the katana’s curved blade, the greatsword’s broad blade, the rapier’s slender point and looped guard, and the war scythe’s hooked head at gameplay distance. Use weathered bronze, rugged iron, and refined steel as the early material cues, then teal platinum, blue mythril, violet astral, and red calamity as the later palette. Keep glow secondary to the blade and hilt. Use [materials and forging](#06-materials-and-forging) for the crafting workflow and [balancing notes](../../docs/BALANCING.md) for gameplay values. The board’s tier ranges are concept labels. Enchantments provide elemental and utility effects.
 
 ## 04 Armor
 Original starter exile layered cloth/leather, wanderer reinforced leather/steel, guild knight silver/charcoal, awakened spellblade dark metal with violet runes. R15-compatible proportions; front/back/side silhouettes and modular pieces. Avoid direct anime character likenesses.
